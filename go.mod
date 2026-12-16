@@ -1,6 +1,6 @@
 module github.com/hostwithquantum/hugo-metamonster
 
-go 1.23.4
+go 1.26
 
 require (
 	github.com/adrg/frontmatter v0.2.0
@@ -15,6 +15,6 @@ require (
 
 require (
 	github.com/BurntSushi/toml v0.3.1 // indirect
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.0
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 )
